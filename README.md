@@ -8,7 +8,7 @@ Vier kleine Client-Mods für **Minecraft 26.4 mit Fabric**, und eine Helfer-Mod,
 | **LookInfo** | Zählt Mobs und Items in Blickrichtung, zeigt Werte von Pferden und Villagern |
 | **RecipePlan** | Zeigt, was dir für ein Rezept noch fehlt, und markiert die Zutaten |
 | **ShieldSight** | Färbt gegnerische Schilde: rot = dein Schlag wird geblockt, grün = er geht durch. Umrandet grün, was du treffen kannst |
-| **ModHelper** | Hält die Mods und sich selbst aktuell und installiert AnvilPlan, LookInfo und RecipePlan, immer erst nach deinem Ja |
+| **ModHelper** | Installiert die Mods und hält sie und sich selbst aktuell, immer erst nach deinem Ja |
 
 ## ModHelper installieren (nur einmal nötig)
 
@@ -18,8 +18,6 @@ Vier kleine Client-Mods für **Minecraft 26.4 mit Fabric**, und eine Helfer-Mod,
 4. Leg `modhelper.jar` hinein und starte Minecraft neu.
 
 Danach reicht auf dem Server ein Rechtsklick auf ein Mod-Schild. Neue Mods und Updates sind nach einem Neustart von Minecraft aktiv.
-
-ShieldSight ist noch nicht auf den Mod-Schildern: Lade beim ersten Mal die Datei `shieldsight-….jar` oben herunter und leg sie in den Ordner `mods`. Updates macht danach ModHelper.
 
 Ohne ModHelper geht es auch: Lade die einzelnen .jar-Dateien oben herunter und leg sie selbst in den Ordner `mods`.
 
@@ -37,8 +35,8 @@ Four small client mods for **Minecraft 26.4 with Fabric**, and a helper that kee
 - **LookInfo**: counts mobs and items where you look, shows values of horses and villagers
 - **RecipePlan**: shows what is missing for a recipe and marks the ingredients
 - **ShieldSight**: colors enemy shields: red = your hit is blocked, green = it gets through. Outlines in green what you can hit
-- **ModHelper**: updates these mods and itself and installs AnvilPlan, LookInfo and RecipePlan, always after your Yes
+- **ModHelper**: installs and updates these mods and itself, always after your Yes
 
-**Install ModHelper once:** you need [Fabric](https://fabricmc.net/use/installer/) for Minecraft 26.4 and [Fabric API](https://modrinth.com/mod/fabric-api). [Download ModHelper](https://github.com/johanio/minecraft-mods/raw/main/modhelper.jar). In Minecraft open *Options → Resource Packs → Open Pack Folder*, go up one folder, open `mods`, put the file there and restart Minecraft. Then right-click a mod sign on the server. ShieldSight is not on the signs yet: download `shieldsight-….jar` above and put it in `mods` once, ModHelper updates it from then on.
+**Install ModHelper once:** you need [Fabric](https://fabricmc.net/use/installer/) for Minecraft 26.4 and [Fabric API](https://modrinth.com/mod/fabric-api). [Download ModHelper](https://github.com/johanio/minecraft-mods/raw/main/modhelper.jar). In Minecraft open *Options → Resource Packs → Open Pack Folder*, go up one folder, open `mods`, put the file there and restart Minecraft. Then right-click a mod sign on the server.
 
 ModHelper only loads files from this project. The list is signed and holds the checksum of every file, so changed files are refused.

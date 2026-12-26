@@ -1,6 +1,6 @@
 # Mods für Minecraft 26.4
-Neu: AnvilPlan 1.3.0, LookInfo 1.8.0 und RecipePlan 1.2.0.
-Klick auf eine Mod, um zu sehen, was neu ist. Der grüne Knopf installiert alle drei.
+Neu dabei: ShieldSight 1.0.0
+Klick auf eine Mod, um zu sehen, was neu ist. Der grüne Knopf installiert alle vier.
 
 ## AnvilPlan
 Version 1.3.0 - Amboss-Rechner
@@ -28,3 +28,13 @@ Neu:
 - Kisten-Log: Öffnest du eine Kiste wieder, siehst du, was seit dem letzten Mal fehlt oder dazugekommen ist.
 - Es zählen nur noch Kisten in deiner Nähe. Wie weit, stellst du in der Suche ein.
 - Der Knopf «Materialien» zeigt alle Rohstoffe und Fertigstoffe eines Rezepts.
+
+## ShieldSight
+Version 1.0.0 - Schild-Farben
+Zeigt dir im Kampf, ob dein Schlag geblockt wird.
+
+Neu:
+- Gegnerische Schilde sind rot, wenn sie deinen Schlag blocken, sonst grün.
+- Nach einem Axt-Treffer steht die Restzeit auf dem Schild.
+- Grün umrandet ist, was du gerade treffen kannst.
+- F7 und F8 schalten die beiden Teile ein und aus.
