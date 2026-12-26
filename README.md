@@ -25,6 +25,10 @@ Ohne ModHelper geht es auch: Lade die einzelnen .jar-Dateien oben herunter und l
 
 ModHelper lädt nur Dateien aus diesem Projekt. Die Liste `mods.signed` ist signiert und enthält die Prüfsumme jeder Datei. Veränderte Dateien werden abgelehnt. Ein Server kann nur den Namen einer Mod vorschlagen, nie eine Adresse.
 
+## Was der Server sieht
+
+Ab Version 1.1.0 teilt ModHelper einem Server mit der Mod *Server Extras* mit, welche Mods du installiert hast (Name und Version) und welche Ressourcenpakete eingeschaltet sind (Name). Das sieht nur der Serverinhaber, und nur solange du online bist. Andere Server bekommen nichts. Wenn du das nicht willst, lösche `modhelper-….jar` oder `modhelper.jar` aus dem Ordner `mods`.
+
 ---
 
 ## English
@@ -40,3 +44,5 @@ Four small client mods for **Minecraft 26.4 with Fabric**, and a helper that kee
 **Install ModHelper once:** you need [Fabric](https://fabricmc.net/use/installer/) for Minecraft 26.4 and [Fabric API](https://modrinth.com/mod/fabric-api). [Download ModHelper](https://github.com/johanio/minecraft-mods/raw/main/modhelper.jar). In Minecraft open *Options → Resource Packs → Open Pack Folder*, go up one folder, open `mods`, put the file there and restart Minecraft. Then right-click a mod sign on the server.
 
 ModHelper only loads files from this project. The list is signed and holds the checksum of every file, so changed files are refused.
+
+**What the server sees:** since version 1.1.0, ModHelper tells a server with the mod *Server Extras* which mods you have installed (name and version) and which resource packs are switched on (name). Only the owner of the server sees this, and only while you are online. Other servers get nothing. If you don't want that, delete ModHelper from the `mods` folder.
