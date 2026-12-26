@@ -1,4 +1,4 @@
-XRu1B+w+qjgEFReUYaC1FkgN/pycHN/7fDYzkAirbzvjjodemjkFZr95HCZleoAS7f+iXdhKFhuPSlO4LsFaCA==
+maKMhLSY+YMvgyDVOkTNH6GvQWs+A6OtVl9YM7RUFGnhP6U7KyBWhbz/ApFm2wOigzshMp2wRdupMfo/YnqpDQ==
 {
   "mods": [
     {
@@ -24,6 +24,14 @@ XRu1B+w+qjgEFReUYaC1FkgN/pycHN/7fDYzkAirbzvjjodemjkFZr95HCZleoAS7f+iXdhKFhuPSlO4
       "version": "1.2.0+26.4",
       "file": "recipeplan-1.2.0+26.4.jar",
       "sha256": "3c6a562dd44351bde13aa008300aa8746499227239e7564c54a65fe505ed641e"
+    },
+    {
+      "id": "shieldsight",
+      "name": "ShieldSight",
+      "minecraft": "26.4",
+      "version": "1.0.0+26.4",
+      "file": "shieldsight-1.0.0+26.4.jar",
+      "sha256": "bf51cd39dc09447bc081412641259fd48ad8601cd8f690eafe5cda66c44e890f"
     },
     {
       "id": "modhelper",
