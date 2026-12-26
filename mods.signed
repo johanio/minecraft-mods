@@ -1,4 +1,4 @@
-cfrf02/Y6pu8v7ylI3g/iowrE0PZJ/KyFKL3WezOMz9ij6NwYfUCOQb48avK+NEQNnHWY8TbTX3remXKf79gAw==
+phIOSE9VWjxtGVjV0rRpO1yjOJNioFFlqb6V6fZg8D+6w+lxrh+ogfgaI87UrnClxMODrgKPlJcKIgqfkv12BQ==
 {
   "mods": [
     {
@@ -21,9 +21,9 @@ cfrf02/Y6pu8v7ylI3g/iowrE0PZJ/KyFKL3WezOMz9ij6NwYfUCOQb48avK+NEQNnHWY8TbTX3remXK
       "id": "recipeplan",
       "name": "RecipePlan",
       "minecraft": "26.4",
-      "version": "1.1.0+26.4",
-      "file": "recipeplan-1.1.0+26.4.jar",
-      "sha256": "c8d8f3893793703d4fe40029c6f6a0aa0e7848cce5061e0acdace9efa05a0262"
+      "version": "1.2.0+26.4",
+      "file": "recipeplan-1.2.0+26.4.jar",
+      "sha256": "3c6a562dd44351bde13aa008300aa8746499227239e7564c54a65fe505ed641e"
     },
     {
       "id": "modhelper",
