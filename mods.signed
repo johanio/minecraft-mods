@@ -1,4 +1,4 @@
-phIOSE9VWjxtGVjV0rRpO1yjOJNioFFlqb6V6fZg8D+6w+lxrh+ogfgaI87UrnClxMODrgKPlJcKIgqfkv12BQ==
+afoKnv6BLU7PM/xb0eIKJ0gATyzSZb+vy2ObCXhVpv2yNDFL0WWOyfUN8yYVFnkQ/zjO+5Idw9GJE6NIwjdQDQ==
 {
   "mods": [
     {
@@ -13,9 +13,9 @@ phIOSE9VWjxtGVjV0rRpO1yjOJNioFFlqb6V6fZg8D+6w+lxrh+ogfgaI87UrnClxMODrgKPlJcKIgqf
       "id": "lookinfo",
       "name": "LookInfo",
       "minecraft": "26.4",
-      "version": "1.6.0+26.4",
-      "file": "lookinfo-1.6.0+26.4.jar",
-      "sha256": "c1232bd93dfeb41d50bf39ecb70dd9b491c0dd78f5a0d12e4e024750ceeb32fa"
+      "version": "1.7.0+26.4",
+      "file": "lookinfo-1.7.0+26.4.jar",
+      "sha256": "511402d24db5cec98fe96ab37d9b0d79eed7b821b14da1ec10149f85c8e285f9"
     },
     {
       "id": "recipeplan",
