@@ -1,5 +1,5 @@
 # Mods für Minecraft 26.4
-Neu: AnvilPlan 1.3.0, LookInfo 1.6.0 und RecipePlan 1.1.0.
+Neu: AnvilPlan 1.3.0, LookInfo 1.6.0 und RecipePlan 1.2.0.
 Klick auf eine Mod, um zu sehen, was neu ist. Der grüne Knopf installiert alle drei.
 
 ## AnvilPlan
@@ -20,8 +20,10 @@ Neu:
 - Die Verzauberungen der Mob-Ausrüstung lassen sich ausblenden.
 
 ## RecipePlan
-Version 1.1.0 - Rezept-Helfer
+Version 1.2.0 - Rezept-Helfer
 Du wählst, was du bauen willst, und siehst, was dir noch fehlt.
 
 Neu:
-- Die Mod merkt sich, was in deinen geöffneten Kisten ist, und zeigt, wo die Zutaten liegen.
+- Kisten-Log: Öffnest du eine Kiste wieder, siehst du, was seit dem letzten Mal fehlt oder dazugekommen ist.
+- Es zählen nur noch Kisten in deiner Nähe. Wie weit, stellst du in der Suche ein.
+- Der Knopf «Materialien» zeigt alle Rohstoffe und Fertigstoffe eines Rezepts.
