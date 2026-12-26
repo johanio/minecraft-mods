@@ -1,5 +1,5 @@
 # Mods für Minecraft 26.4
-Neu dabei: ShieldSight 1.0.0
+Neu: LookInfo 1.10.0
 Klick auf eine Mod, um zu sehen, was neu ist. Der grüne Knopf installiert alle vier.
 
 ## AnvilPlan
@@ -12,13 +12,12 @@ Neu:
 - Markierungen in einer Kiste verschwinden, wenn du sie schliesst.
 
 ## LookInfo
-Version 1.8.0 - Blick-Info
+Version 1.10.0 - Blick-Info
 Zählt Mobs und Items in deiner Blickrichtung und zeigt Werte von Pferden und Villagern.
 
 Neu:
-- Beim Reiten siehst du Tempo und Sprungkraft deines Pferdes.
-- Andere Pferde werden mit deinem und deinem besten verglichen.
-- Alles Sichtbare wird umrandet, egal wie weit weg. Durch Wände geht es nur noch bei 1 Block Dicke.
+- Im Kampf oder mit einer Waffe in der Hand blendet sich LookInfo aus.
+- Mit /lookinfo stellst du ein, bei welchen Items das passiert.
 
 ## RecipePlan
 Version 1.2.0 - Rezept-Helfer
