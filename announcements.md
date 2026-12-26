@@ -1,5 +1,5 @@
 # Mods für Minecraft 26.4
-Neu: AnvilPlan 1.3.0, LookInfo 1.6.0 und RecipePlan 1.2.0.
+Neu: AnvilPlan 1.3.0, LookInfo 1.8.0 und RecipePlan 1.2.0.
 Klick auf eine Mod, um zu sehen, was neu ist. Der grüne Knopf installiert alle drei.
 
 ## AnvilPlan
@@ -12,12 +12,13 @@ Neu:
 - Markierungen in einer Kiste verschwinden, wenn du sie schliesst.
 
 ## LookInfo
-Version 1.6.0 - Blick-Info
+Version 1.8.0 - Blick-Info
 Zählt Mobs und Items in deiner Blickrichtung und zeigt Werte von Pferden und Villagern.
 
 Neu:
-- Das Sichtfeld ist breiter und kürzer: 45 Grad pro Seite, 25 Blöcke weit.
-- Die Verzauberungen der Mob-Ausrüstung lassen sich ausblenden.
+- Beim Reiten siehst du Tempo und Sprungkraft deines Pferdes.
+- Andere Pferde werden mit deinem und deinem besten verglichen.
+- Alles Sichtbare wird umrandet, egal wie weit weg. Durch Wände geht es nur noch bei 1 Block Dicke.
 
 ## RecipePlan
 Version 1.2.0 - Rezept-Helfer
