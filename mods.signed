@@ -1,4 +1,4 @@
-wxvSwAQOWxQaAP/NTDmJtbAJqk3ozbwAndYORg1fs+lY6mq8ViIUCGWHsXOsqko1vUqQCl0sM4s6oBkgerJfDg==
++XT2jCaOi8uhfYZn6ONqTd3P1QX/vPWiTnXZmRMnXxV8JCCj8K/Tm24R6TuJDu3JKiPp659KsSLss3dQ6wPPCA==
 {
   "mods": [
     {
@@ -37,9 +37,9 @@ wxvSwAQOWxQaAP/NTDmJtbAJqk3ozbwAndYORg1fs+lY6mq8ViIUCGWHsXOsqko1vUqQCl0sM4s6oBkg
       "id": "modhelper",
       "name": "ModHelper",
       "minecraft": "26.4",
-      "version": "1.0.0+26.4",
-      "file": "modhelper-1.0.0+26.4.jar",
-      "sha256": "18911e7cc509e04bc65aa65c6e837bd26a1ab44b8a9f88a562aa76c04f409d5d"
+      "version": "1.1.0+26.4",
+      "file": "modhelper-1.1.0+26.4.jar",
+      "sha256": "b00159314a18330d2a819c80684c7759e124c21b2b703c49b3d9aee437fb711b"
     }
   ]
 }
