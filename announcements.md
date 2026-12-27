@@ -1,6 +1,6 @@
 # Mods für Minecraft 26.4
-Neu: LookInfo 1.10.0
-Klick auf eine Mod, um zu sehen, was neu ist. Der grüne Knopf installiert alle vier.
+Neu: WhosOn 1.0.0
+Klick auf eine Mod, um zu sehen, was neu ist. Der grüne Knopf installiert alle fünf.
 
 ## AnvilPlan
 Version 1.3.0 - Amboss-Rechner
@@ -37,3 +37,12 @@ Neu:
 - Nach einem Axt-Treffer steht die Restzeit auf dem Schild.
 - Grün umrandet ist, was du gerade treffen kannst.
 - F7 und F8 schalten die beiden Teile ein und aus.
+
+## WhosOn
+Version 1.0.0 - Wer ist online?
+Zeigt dir in der Serverliste, wer gerade online ist, nicht nur wie viele.
+
+Neu:
+- Die Namen stehen grün neben der Spielerzahl.
+- Klick auf einen Server, um mehr Namen zu sehen.
+- Halte die Maus auf die Namen für die ganze Liste.

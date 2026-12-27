@@ -1,4 +1,4 @@
-c09N5CO7i8gJovZ4GUspG0EEyVXQyu/Iym1Kkp0VdX1R7ahkhqEWU7Bz16ZFaXJGJwogPsvV9f6vqeFhVdfSAQ==
++N7zbZO6WPgdmBaoAu0CzweTdsrWWsGxyUHZT+jbj3Gak50gysl84GDhKVipbnDTKU5d8+jA+kjsccG7CaFYAQ==
 {
   "mods": [
     {
@@ -32,6 +32,14 @@ c09N5CO7i8gJovZ4GUspG0EEyVXQyu/Iym1Kkp0VdX1R7ahkhqEWU7Bz16ZFaXJGJwogPsvV9f6vqeFh
       "version": "1.0.0+26.4",
       "file": "shieldsight-1.0.0+26.4.jar",
       "sha256": "bf51cd39dc09447bc081412641259fd48ad8601cd8f690eafe5cda66c44e890f"
+    },
+    {
+      "id": "whoson",
+      "name": "WhosOn",
+      "minecraft": "26.4",
+      "version": "1.0.0+26.4",
+      "file": "whoson-1.0.0+26.4.jar",
+      "sha256": "139d1985787c4b702782a6abb004393cba6b89eaedc639c327cb72ec485129cb"
     },
     {
       "id": "modhelper",
