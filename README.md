@@ -39,7 +39,7 @@ Four small client mods for **Minecraft 26.4 with Fabric**, and a helper that kee
 - **LookInfo**: counts mobs and items where you look, shows values of horses and villagers
 - **RecipePlan**: shows what is missing for a recipe and marks the ingredients
 - **ShieldSight**: colors enemy shields: red = your hit is blocked, green = it gets through. Outlines in green what you can hit
-- **ModHelper**: installs and updates these mods and itself, always after your Yes
+- **ModHelper**: installs and updates these mods and itself. It asks first; for updates you can choose "Always automatic" (switch it off with `/modhelper`)
 
 **Install ModHelper once:** you need [Fabric](https://fabricmc.net/use/installer/) for Minecraft 26.4 and [Fabric API](https://modrinth.com/mod/fabric-api). [Download ModHelper](https://github.com/johanio/minecraft-mods/raw/main/modhelper.jar). In Minecraft open *Options → Resource Packs → Open Pack Folder*, go up one folder, open `mods`, put the file there and restart Minecraft. Then right-click a mod sign on the server.
 

@@ -1,4 +1,4 @@
-+XT2jCaOi8uhfYZn6ONqTd3P1QX/vPWiTnXZmRMnXxV8JCCj8K/Tm24R6TuJDu3JKiPp659KsSLss3dQ6wPPCA==
+c09N5CO7i8gJovZ4GUspG0EEyVXQyu/Iym1Kkp0VdX1R7ahkhqEWU7Bz16ZFaXJGJwogPsvV9f6vqeFhVdfSAQ==
 {
   "mods": [
     {
@@ -37,9 +37,9 @@
       "id": "modhelper",
       "name": "ModHelper",
       "minecraft": "26.4",
-      "version": "1.1.0+26.4",
-      "file": "modhelper-1.1.0+26.4.jar",
-      "sha256": "b00159314a18330d2a819c80684c7759e124c21b2b703c49b3d9aee437fb711b"
+      "version": "1.2.0+26.4",
+      "file": "modhelper-1.2.0+26.4.jar",
+      "sha256": "14b052243bcb097cab87f5a557c7d74f798697a20b88335c9590ef8fb2f667e3"
     }
   ]
 }
