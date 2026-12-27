@@ -47,4 +47,4 @@ Five small client mods for **Minecraft 26.4 with Fabric**, and a helper that kee
 
 ModHelper only loads files from this project. The list is signed and holds the checksum of every file, so changed files are refused.
 
-**What the server sees:** since version 1.1.0, ModHelper tells a server with the mod *Server Extras* which mods you have installed (name and version) and which resource packs are switched on (name). Only the owner of the server sees this. The server keeps your last list with its date, so the owner can also see it while you are offline. Other servers get nothing. If you don't want that, delete ModHelper from the `mods` folder.
+**What the server sees:** since version 1.1.0, ModHelper tells a server with the mod *Server Extras* which mods you have installed (name and version) and which resource packs are switched on (name). Everyone on that server can see this. The server keeps your last list with its date, so others can also see it while you are offline. Other servers get nothing. If you don't want that, delete ModHelper from the `mods` folder.
