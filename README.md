@@ -29,7 +29,7 @@ ModHelper lädt nur Dateien aus diesem Projekt. Die Liste `mods.signed` ist sign
 
 ## Was der Server sieht
 
-Ab Version 1.1.0 teilt ModHelper einem Server mit der Mod *Server Extras* mit, welche Mods du installiert hast (Name und Version) und welche Ressourcenpakete eingeschaltet sind (Name). Das sieht nur der Serverinhaber, und nur solange du online bist. Andere Server bekommen nichts. Wenn du das nicht willst, lösche `modhelper-….jar` oder `modhelper.jar` aus dem Ordner `mods`.
+Ab Version 1.1.0 teilt ModHelper einem Server mit der Mod *Server Extras* mit, welche Mods du installiert hast (Name und Version) und welche Ressourcenpakete eingeschaltet sind (Name). Das können alle auf diesem Server sehen. Der Server behält deine letzte Liste mit Datum, darum sehen andere sie auch, wenn du offline bist. Andere Server bekommen nichts. Wenn du das nicht willst, lösche `modhelper-….jar` oder `modhelper.jar` aus dem Ordner `mods`.
 
 ---
 
