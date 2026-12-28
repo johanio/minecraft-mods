@@ -1,4 +1,4 @@
-X4c+d/3237wPuYhdcyiiyK73VCvw9DJ6cGvJ/TsQ6IUdW+VGVxkt7RQ88uGhO2/KORPch7rzCMeH8bE4DHZPBw==
+5rh7Mz/yzuAPI/hkkNwQACpZYAApR5kbQKPR7RkBMi1DVsqGLox177afHHu2OwIc5bJuhPbkfZ/HHbMAlDo2DA==
 {
   "mods": [
     {
@@ -13,9 +13,9 @@ X4c+d/3237wPuYhdcyiiyK73VCvw9DJ6cGvJ/TsQ6IUdW+VGVxkt7RQ88uGhO2/KORPch7rzCMeH8bE4
       "id": "lookinfo",
       "name": "LookInfo",
       "minecraft": "26.4",
-      "version": "1.11.0+26.4",
-      "file": "lookinfo-1.11.0+26.4.jar",
-      "sha256": "2919cbddd616a75cd3c9460e845a79d541d5447725528c24e8af2e95ed0f5c33"
+      "version": "1.11.1+26.4",
+      "file": "lookinfo-1.11.1+26.4.jar",
+      "sha256": "874cc2c9c785a8f5d228ef18c2daf6d3994493149cc1eed24cec7c3aacb76516"
     },
     {
       "id": "recipeplan",
@@ -40,6 +40,14 @@ X4c+d/3237wPuYhdcyiiyK73VCvw9DJ6cGvJ/TsQ6IUdW+VGVxkt7RQ88uGhO2/KORPch7rzCMeH8bE4
       "version": "1.0.0+26.4",
       "file": "whoson-1.0.0+26.4.jar",
       "sha256": "139d1985787c4b702782a6abb004393cba6b89eaedc639c327cb72ec485129cb"
+    },
+    {
+      "id": "gearinfo",
+      "name": "GearInfo",
+      "minecraft": "26.4",
+      "version": "1.2.0+26.4",
+      "file": "gearinfo-1.2.0+26.4.jar",
+      "sha256": "86fec0ccea0f8e52450478810a5e0b8a633f35570aaaadfe8f48187ab6fa8ff8"
     },
     {
       "id": "modhelper",

@@ -1,6 +1,6 @@
 # Mods für Minecraft 26.4
-Neu: LookInfo 1.11.0
-Klick auf eine Mod, um zu sehen, was neu ist. Der grüne Knopf installiert alle fünf.
+Neu: GearInfo 1.2.0
+Klick auf eine Mod, um zu sehen, was neu ist. Der grüne Knopf installiert alle sechs.
 
 ## AnvilPlan
 Version 1.3.0 - Amboss-Rechner
@@ -12,7 +12,7 @@ Neu:
 - Markierungen in einer Kiste verschwinden, wenn du sie schliesst.
 
 ## LookInfo
-Version 1.11.0 - Blick-Info
+Version 1.11.1 - Blick-Info
 Zählt Mobs und Items in deiner Blickrichtung und zeigt Werte von Pferden und Villagern.
 
 Neu:
@@ -47,3 +47,13 @@ Neu:
 - Die Namen stehen grün neben der Spielerzahl.
 - Klick auf einen Server, um mehr Namen zu sehen.
 - Halte die Maus auf die Namen für die ganze Liste.
+
+## GearInfo
+Version 1.2.0 - Haltbarkeit und Totems
+Zeigt dir, wie lange deine Ausrüstung noch hält und wie viele Totems du hast.
+
+Neu:
+- Neben der Hotbar siehst du die Haltbarkeit deiner Rüstung und der Items in beiden Händen.
+- Fährst du über ein Item, steht seine Haltbarkeit dabei.
+- Eine rote Warnung kommt, wenn du ein Totem dabei hast, aber keins in der Hand.
+- Mit /gearinfo schaltest du jeden Teil ein und aus.
