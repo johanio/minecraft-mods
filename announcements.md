@@ -1,5 +1,5 @@
 # Mods für Minecraft 26.4
-Neu: WhosOn 1.0.0
+Neu: LookInfo 1.11.0
 Klick auf eine Mod, um zu sehen, was neu ist. Der grüne Knopf installiert alle fünf.
 
 ## AnvilPlan
@@ -12,12 +12,13 @@ Neu:
 - Markierungen in einer Kiste verschwinden, wenn du sie schliesst.
 
 ## LookInfo
-Version 1.10.0 - Blick-Info
+Version 1.11.0 - Blick-Info
 Zählt Mobs und Items in deiner Blickrichtung und zeigt Werte von Pferden und Villagern.
 
 Neu:
 - Im Kampf oder mit einer Waffe in der Hand blendet sich LookInfo aus.
 - Mit /lookinfo stellst du ein, bei welchen Items das passiert.
+- Dort wählst du jetzt auch, was im Kampf sichtbar bleibt, zum Beispiel alles ausser der Pferde-Info.
 
 ## RecipePlan
 Version 1.2.0 - Rezept-Helfer
