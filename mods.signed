@@ -1,4 +1,4 @@
-Xyu9WiwJkt8ZMUMm+zwUl9dhcPqwKDw9pd7LNv+ZcqduArm2DE2YdMGbI5bwoyi4V/duVPh4rvKFMvKhmihjBA==
+JPTOyHzjAWXNdWbfl7haPK1+Yqbp7Bfpkyi1GrCH134faQaLT6M0q39eu8/xwPsiRMeoMB2zHKs+3qa2VjWGAg==
 {
   "mods": [
     {
@@ -48,6 +48,14 @@ Xyu9WiwJkt8ZMUMm+zwUl9dhcPqwKDw9pd7LNv+ZcqduArm2DE2YdMGbI5bwoyi4V/duVPh4rvKFMvKh
       "version": "1.6.0+26.4",
       "file": "gearinfo-1.6.0+26.4.jar",
       "sha256": "53c99940593f4b9906af1dd13d00b75e09388bd8e93bc05f0f3a512ab43c04d3"
+    },
+    {
+      "id": "fightrecorder",
+      "name": "FightRecorder",
+      "minecraft": "26.4",
+      "version": "1.1.1+26.4",
+      "file": "fightrecorder-1.1.1+26.4.jar",
+      "sha256": "e5e6e4a2c2183b21bbef0596d0395d396195b5a154d5b80985593dfb0c109cad"
     },
     {
       "id": "modhelper",

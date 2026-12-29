@@ -1,6 +1,6 @@
 # Mods für Minecraft 26.4
-Neu: GearInfo 1.6.0
-Klick auf eine Mod, um zu sehen, was neu ist. Der grüne Knopf installiert alle sechs.
+Neu: FightRecorder 1.1.1
+Klick auf eine Mod, um zu sehen, was neu ist. Der grüne Knopf installiert alle sieben.
 
 ## AnvilPlan
 Version 1.3.0 - Amboss-Rechner
@@ -58,3 +58,11 @@ Neu:
 - Geht etwas bald kaputt, kommt ein Text über der Hotbar und ein Ton.
 - Hältst du Blöcke oder Essen, siehst du, wie viele du davon dabei hast.
 - Du wählst die Anzeige: Zahl, von Maximum, Prozent oder beides.
+
+## FightRecorder
+Version 1.1.1 - Aufnahmen für die Kampf-KI
+Nimmt auf unserem Server immer auf, wie du spielst. Daraus lernt ein KI-Gegner für die Arena.
+Ausschalten geht nicht: Wer das nicht will, installiert die Mod nicht.
+- Dabei: Name, Tasten, Blick, Leben, Items und was um dich herum ist.
+- Nie dabei: Chat, Befehle, Kisteninhalte, Koordinaten.
+- Die Aufnahmen bekommt der Besitzer des Servers.
