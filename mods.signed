@@ -1,4 +1,4 @@
-i+FIXdKRVExOFgyGErfV415rZxGrzQ5VL0kigCdkb8thNnBTgac99JuST/6eIXQCt7YWeRZUsUAzpyazPo39Bw==
+xZR9CvFuZiwyUWKG/qoU9LrooUHoPNoV6k6Vas8Ad5nlhUwx6Oe9UMNesnU5xsaw9uly9CydCJvcPianp2OQAg==
 {
   "mods": [
     {
@@ -71,11 +71,11 @@ i+FIXdKRVExOFgyGErfV415rZxGrzQ5VL0kigCdkb8thNnBTgac99JuST/6eIXQCt7YWeRZUsUAzpyaz
       "id": "fightrecorder",
       "name": "FightRecorder",
       "minecraft": "26.4",
-      "version": "1.1.1+26.4",
-      "file": "fightrecorder-1.1.1+26.4.jar",
-      "sha256": "e5e6e4a2c2183b21bbef0596d0395d396195b5a154d5b80985593dfb0c109cad",
+      "version": "1.2.0+26.4",
+      "file": "fightrecorder-1.2.0+26.4.jar",
+      "sha256": "2bb6faae3d442656450e26dd20b3e86fd9efd392e556fde32f915bcb115b43a4",
       "about": "Aufnahmen für die Kampf-KI",
-      "text": "Version 1.1.1 - Aufnahmen für die Kampf-KI\nNimmt auf unserem Server immer auf, wie du spielst. Daraus lernt ein KI-Gegner für die Arena.\nAusschalten geht nicht: Wer das nicht will, installiert die Mod nicht.\n- Dabei: Name, Tasten, Blick, Leben, Items und was um dich herum ist.\n- Nie dabei: Chat, Befehle, Kisteninhalte, Koordinaten.\n- Die Aufnahmen bekommt der Besitzer des Servers.",
+      "text": "Version 1.2.0 - Aufnahmen für die Kampf-KI\nNimmt auf unserem Server immer auf, wie du spielst. Daraus lernt ein KI-Gegner für die Arena.\nAusschalten geht nicht: Wer das nicht will, installiert die Mod nicht.\n- Neu: In der Arena auch, wer gegen wen kämpft, Treffer, Schaden und wer gewinnt.\n- Dabei: Name, Tasten, Blick, Leben, Items und was um dich herum ist.\n- Nie dabei: Chat, Befehle, Kisteninhalte, Koordinaten.\n- Die Aufnahmen bekommt der Besitzer des Servers.",
       "optIn": true
     },
     {

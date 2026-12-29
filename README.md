@@ -34,7 +34,7 @@ Ab Version 1.1.0 teilt ModHelper einem Server mit der Mod *Server Extras* mit, w
 
 ## Was FightRecorder aufnimmt
 
-Nur auf einem Server mit *Server Extras* oder *FightRecorder*, dort die ganze Zeit: deinen Namen, Tasten, Blick, Leben, Items und die Blöcke, Mobs und Spieler um dich herum (andere Spieler ohne Namen). Die Aufnahmen gehen an diesen Server, sein Besitzer trainiert damit eine KI. Nie aufgenommen werden Chat, Befehle, der Inhalt von Kisten oder deine Koordinaten. Ein Fenster erklärt das vor der ersten Aufnahme. Ausschalten geht nicht: Wenn du das nicht willst, installiere die Mod nicht oder lösche `fightrecorder-….jar`.
+Nur auf einem Server mit *Server Extras* oder *FightRecorder*, dort die ganze Zeit: deinen Namen, Tasten, Blick, Leben, Items und die Blöcke, Mobs und Spieler um dich herum (andere Spieler ohne Namen, ausser in der Arena: dort auch, wer gegen wen kämpft, Treffer, Schaden und wer gewinnt). Die Aufnahmen gehen an diesen Server, sein Besitzer trainiert damit eine KI. Nie aufgenommen werden Chat, Befehle, der Inhalt von Kisten oder deine Koordinaten. Ein Fenster erklärt das vor der ersten Aufnahme. Ausschalten geht nicht: Wenn du das nicht willst, installiere die Mod nicht oder lösche `fightrecorder-….jar`.
 
 ---
 
@@ -57,4 +57,4 @@ ModHelper only loads files from this project. The list is signed and holds the c
 
 **What the server sees:** since version 1.1.0, ModHelper tells a server with the mod *Server Extras* which mods you have installed (name and version) and which resource packs are switched on (name). Everyone on that server can see this. The server keeps your last list with its date, so others can also see it while you are offline. Other servers get nothing. If you don't want that, delete ModHelper from the `mods` folder.
 
-**What FightRecorder records:** only on a server with *Server Extras* or *FightRecorder*, and there all the time: your name, keys, view, health, items, and the blocks, mobs and players around you (other players without their name). The recordings are sent to that server, and its owner trains an AI with them. It never records chat, commands, what is in chests, or your coordinates. A window explains this before the first recording. It cannot be switched off: if you don't want it, don't install the mod or delete it from the `mods` folder.
+**What FightRecorder records:** only on a server with *Server Extras* or *FightRecorder*, and there all the time: your name, keys, view, health, items, and the blocks, mobs and players around you (other players without their name, except in the arena: there also who fights whom, hits, damage and who wins). The recordings are sent to that server, and its owner trains an AI with them. It never records chat, commands, what is in chests, or your coordinates. A window explains this before the first recording. It cannot be switched off: if you don't want it, don't install the mod or delete it from the `mods` folder.

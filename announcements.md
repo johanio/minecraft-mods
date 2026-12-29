@@ -1,5 +1,5 @@
 # Mods für Minecraft 26.4
-Neu: FightRecorder 1.1.1
+Neu: FightRecorder 1.2.0
 Klick auf eine Mod, um zu sehen, was neu ist. Der grüne Knopf installiert alle sieben.
 
 ## AnvilPlan
@@ -60,9 +60,10 @@ Neu:
 - Du wählst die Anzeige: Zahl, von Maximum, Prozent oder beides.
 
 ## FightRecorder
-Version 1.1.1 - Aufnahmen für die Kampf-KI
+Version 1.2.0 - Aufnahmen für die Kampf-KI
 Nimmt auf unserem Server immer auf, wie du spielst. Daraus lernt ein KI-Gegner für die Arena.
 Ausschalten geht nicht: Wer das nicht will, installiert die Mod nicht.
+- Neu: In der Arena auch, wer gegen wen kämpft, Treffer, Schaden und wer gewinnt.
 - Dabei: Name, Tasten, Blick, Leben, Items und was um dich herum ist.
 - Nie dabei: Chat, Befehle, Kisteninhalte, Koordinaten.
 - Die Aufnahmen bekommt der Besitzer des Servers.
