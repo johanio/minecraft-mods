@@ -1,4 +1,4 @@
-5rh7Mz/yzuAPI/hkkNwQACpZYAApR5kbQKPR7RkBMi1DVsqGLox177afHHu2OwIc5bJuhPbkfZ/HHbMAlDo2DA==
+Xyu9WiwJkt8ZMUMm+zwUl9dhcPqwKDw9pd7LNv+ZcqduArm2DE2YdMGbI5bwoyi4V/duVPh4rvKFMvKhmihjBA==
 {
   "mods": [
     {
@@ -45,9 +45,9 @@
       "id": "gearinfo",
       "name": "GearInfo",
       "minecraft": "26.4",
-      "version": "1.2.0+26.4",
-      "file": "gearinfo-1.2.0+26.4.jar",
-      "sha256": "86fec0ccea0f8e52450478810a5e0b8a633f35570aaaadfe8f48187ab6fa8ff8"
+      "version": "1.6.0+26.4",
+      "file": "gearinfo-1.6.0+26.4.jar",
+      "sha256": "53c99940593f4b9906af1dd13d00b75e09388bd8e93bc05f0f3a512ab43c04d3"
     },
     {
       "id": "modhelper",

@@ -1,5 +1,5 @@
 # Mods für Minecraft 26.4
-Neu: GearInfo 1.2.0
+Neu: GearInfo 1.6.0
 Klick auf eine Mod, um zu sehen, was neu ist. Der grüne Knopf installiert alle sechs.
 
 ## AnvilPlan
@@ -49,11 +49,12 @@ Neu:
 - Halte die Maus auf die Namen für die ganze Liste.
 
 ## GearInfo
-Version 1.2.0 - Haltbarkeit und Totems
+Version 1.6.0 - Haltbarkeit und Totems
 Zeigt dir, wie lange deine Ausrüstung noch hält und wie viele Totems du hast.
 
 Neu:
-- Neben der Hotbar siehst du die Haltbarkeit deiner Rüstung und der Items in beiden Händen.
-- Fährst du über ein Item, steht seine Haltbarkeit dabei.
-- Eine rote Warnung kommt, wenn du ein Totem dabei hast, aber keins in der Hand.
-- Mit /gearinfo schaltest du jeden Teil ein und aus.
+- Die Taste G öffnet die Einstellungen.
+- Alle Anzeigen kannst du mit der Maus verschieben und grösser oder kleiner machen.
+- Geht etwas bald kaputt, kommt ein Text über der Hotbar und ein Ton.
+- Hältst du Blöcke oder Essen, siehst du, wie viele du davon dabei hast.
+- Du wählst die Anzeige: Zahl, von Maximum, Prozent oder beides.
