@@ -1,6 +1,6 @@
 # Mods für Minecraft 26.4
-Neu: FightRecorder 1.2.0
-Klick auf eine Mod, um zu sehen, was neu ist. Der grüne Knopf installiert alle sieben.
+Neu: NextUp und FarmBot
+Klick auf eine Mod, um zu sehen, was neu ist. Der grüne Knopf installiert alle neun.
 
 ## AnvilPlan
 Version 1.3.0 - Amboss-Rechner
@@ -58,6 +58,28 @@ Neu:
 - Geht etwas bald kaputt, kommt ein Text über der Hotbar und ein Ton.
 - Hältst du Blöcke oder Essen, siehst du, wie viele du davon dabei hast.
 - Du wählst die Anzeige: Zahl, von Maximum, Prozent oder beides.
+
+## NextUp
+Version 1.3.1 - Nächste Advancements
+Zeigt dir, welche Advancements du als Nächstes am besten machst und was dir dafür fehlt.
+
+Neu:
+- F10 öffnet die Liste. Dort heftest du auch mehrere Ziele an, F12 wechselt zwischen ihnen.
+- Goldene Rahmen zeigen, in welchen Kisten die nötigen Items liegen. Dafür brauchst du auch RecipePlan.
+- Beim Bauen und an der Werkbank siehst du, was wohin kommt.
+- Ein Pfeil zeigt zu fehlenden Biomen, die auf deiner Karte sind.
+- Geheime Advancements werden nur gezählt, nicht verraten.
+
+## FarmBot
+Version 1.13.0 - Farmt für dich
+Du sagst, was du brauchst, und deine Figur holt es selbst. Auf anderen Servern ist das oft verboten: Frag dort zuerst.
+
+Neu:
+- F9 öffnet die Auswahl. Nochmals F9 stoppt sofort.
+- Holz, Stein, Erde, Sand, Erze, Netherite, Pflanzen, Tiere, Monster und mehr.
+- Dein eigenes Feld: erntet nur Reifes und pflanzt neu.
+- Lässt Gebautes und eingezäunte Tiere in Ruhe. Greift nie Spieler an.
+- Bei 4 Herzen oder weniger loggt er dich nach einem Treffer aus.
 
 ## FightRecorder
 Version 1.2.0 - Aufnahmen für die Kampf-KI

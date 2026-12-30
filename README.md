@@ -1,6 +1,6 @@
 # Minecraft Mods
 
-Sieben kleine Mods für **Minecraft 26.4 mit Fabric**, und eine Helfer-Mod, die sie installiert und aktuell hält. *(English below)*
+Neun kleine Mods für **Minecraft 26.4 mit Fabric**, und eine Helfer-Mod, die sie installiert und aktuell hält. *(English below)*
 
 | Mod | Was sie macht |
 | --- | --- |
@@ -10,6 +10,8 @@ Sieben kleine Mods für **Minecraft 26.4 mit Fabric**, und eine Helfer-Mod, die 
 | **ShieldSight** | Färbt gegnerische Schilde: rot = dein Schlag wird geblockt, grün = er geht durch. Umrandet grün, was du treffen kannst |
 | **WhosOn** | Zeigt in der Serverliste die Namen der Spieler, die online sind, statt nur der Zahl |
 | **GearInfo** | Zeigt die Haltbarkeit von Rüstung und Items, zählt Totems und warnt, wenn keins in der Hand ist |
+| **NextUp** | Zeigt, welche Advancements du als Nächstes am besten machst, was dir dafür fehlt und wo es liegt |
+| **FarmBot** | Deine Figur farmt selbst, was du bestellst: Holz, Stein, Erze, Pflanzen, Tiere und mehr. Viele Server verbieten das, frag zuerst |
 | **FightRecorder** | Nimmt auf unserem Server auf, wie du spielst, damit ein KI-Gegner daraus lernt. Immer an, siehe unten |
 | **ModHelper** | Installiert die Mods und hält sie und sich selbst aktuell, immer erst nach deinem Ja |
 
@@ -40,7 +42,7 @@ Nur auf einem Server mit *Server Extras* oder *FightRecorder*, dort die ganze Ze
 
 ## English
 
-Seven small mods for **Minecraft 26.4 with Fabric**, and a helper that keeps them up to date.
+Nine small mods for **Minecraft 26.4 with Fabric**, and a helper that keeps them up to date.
 
 - **AnvilPlan**: the cheapest order to combine books and items in an anvil
 - **LookInfo**: counts mobs and items where you look, shows values of horses and villagers
@@ -48,6 +50,8 @@ Seven small mods for **Minecraft 26.4 with Fabric**, and a helper that keeps the
 - **ShieldSight**: colors enemy shields: red = your hit is blocked, green = it gets through. Outlines in green what you can hit
 - **WhosOn**: shows the names of the players who are online in the server list, not only how many
 - **GearInfo**: shows the durability of armor and items, counts totems and warns when none is in a hand
+- **NextUp**: shows which advancements are best to do next, what you still need for them and where it is
+- **FarmBot**: your character gathers what you order: wood, stone, ores, plants, animals and more. Many servers forbid this, so ask first
 - **FightRecorder**: records on our server how you play, so that an AI opponent can learn from it. Always on, see below
 - **ModHelper**: installs and updates these mods and itself. It asks first; for updates you can choose "Always automatic" (switch it off with `/modhelper`)
 
