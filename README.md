@@ -32,7 +32,11 @@ ModHelper lädt nur Dateien aus diesem Projekt. Die Liste `mods.signed` ist sign
 
 ## Was der Server sieht
 
-Ab Version 1.1.0 teilt ModHelper einem Server mit der Mod *Server Extras* mit, welche Mods du installiert hast (Name und Version) und welche Ressourcenpakete eingeschaltet sind (Name). Das können alle auf diesem Server sehen. Der Server behält deine letzte Liste mit Datum, darum sehen andere sie auch, wenn du offline bist. Andere Server bekommen nichts. Wenn du das nicht willst, lösche `modhelper-….jar` oder `modhelper.jar` aus dem Ordner `mods`.
+Alle Mods aus diesem Projekt (die einzelnen Mods in den Versionen ab Januar 2027, ModHelper ab 1.1.0) teilen einem Server mit der Mod *Server Extras*, zum Beispiel unserem, zwei Dinge mit: welche Mods du installiert hast, auch fremde (Name und Version), und welche Ressourcenpakete eingeschaltet sind (Name). Dafür genügt eine einzige dieser Mods, ModHelper braucht es nicht. So lassen sich Cheats leichter erkennen.
+
+- **Wer das sieht:** alle auf diesem Server, mit `/playermods`. Der Server behält deine letzte Liste mit Datum, darum sehen andere sie auch, wenn du offline bist.
+- **Wann:** beim Beitreten und wenn du ein Ressourcenpaket ein- oder ausschaltest. Andere Server bekommen nichts.
+- **Wenn du das nicht willst:** Ausschalten geht nicht. Lösche alle Mods aus diesem Projekt aus dem Ordner `mods`, nicht nur ModHelper. Eine Liste, die der Server schon hat, bleibt dort.
 
 ## Was FightRecorder aufnimmt
 
@@ -59,6 +63,10 @@ Nine small mods for **Minecraft 26.4 with Fabric**, and a helper that keeps them
 
 ModHelper only loads files from this project. The list is signed and holds the checksum of every file, so changed files are refused.
 
-**What the server sees:** since version 1.1.0, ModHelper tells a server with the mod *Server Extras* which mods you have installed (name and version) and which resource packs are switched on (name). Everyone on that server can see this. The server keeps your last list with its date, so others can also see it while you are offline. Other servers get nothing. If you don't want that, delete ModHelper from the `mods` folder.
+**What the server sees:** all mods from this project (the single mods in the versions from January 2027 on, ModHelper since 1.1.0) tell a server with the mod *Server Extras*, such as ours, two things: which mods you have installed, including mods by others (name and version), and which resource packs are switched on (name). One of these mods is enough, it does not need ModHelper. This makes cheats easier to spot.
+
+- **Who can see it:** everyone on that server, with `/playermods`. The server keeps your last list with its date, so others can also see it while you are offline.
+- **When:** when you join, and when you switch a resource pack on or off. Other servers get nothing.
+- **If you don't want that:** it cannot be switched off. Delete all mods from this project from the `mods` folder, not only ModHelper. A list the server already has stays there.
 
 **What FightRecorder records:** only on a server with *Server Extras* or *FightRecorder*, and there all the time: your name, keys, view, health, items, and the blocks, mobs and players around you (other players without their name, except in the arena: there also who fights whom, hits, damage and who wins). The recordings are sent to that server, and its owner trains an AI with them. It never records chat, commands, what is in chests, or your coordinates. A window explains this before the first recording. It cannot be switched off: if you don't want it, don't install the mod or delete it from the `mods` folder.
